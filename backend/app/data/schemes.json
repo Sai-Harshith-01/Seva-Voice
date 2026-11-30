@@ -1,0 +1,429 @@
+[
+  {
+    "scheme_id": "pm-kisan",
+    "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "description": "Central sector scheme providing direct income support to eligible landholding farmer families across India to supplement financial needs for agricultural inputs.",
+    "category": "agriculture",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Landholding farmer families with cultivable landholding subject to exclusion criteria.",
+    "eligibility_conditions": [
+      "Must be a landholding farmer family with cultivable land in state land records",
+      "Must not fall under institutional landholder or high-income exclusion categories",
+      "Aadhaar-seeded bank account required for Direct Benefit Transfer"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer"],
+      "age_groups": ["adult", "senior"],
+      "requires_farmer_category": true,
+      "income_excluded": ["high"]
+    },
+    "benefits": "₹6,000 per year in three equal four-monthly installments of ₹2,000 via Direct Benefit Transfer.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Landholding / Record of Rights (RoR) document",
+      "Active bank account details linked with Aadhaar"
+    ],
+    "application_process": "Register online via the PM-KISAN portal (Farmer's Corner), through a Common Service Centre (CSC), or via State Nodal Officer / Rythu Bharosa Kendra.",
+    "official_website": "https://pmkisan.gov.in/",
+    "source_reference": "Ministry of Agriculture & Farmers Welfare, Government of India (pmkisan.gov.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "pmfby",
+    "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "description": "National crop insurance scheme offering financial protection to farmers against crop loss or damage arising from unforeseen natural calamities, pests, and diseases.",
+    "category": "agriculture",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Loanee and non-loanee farmers cultivating notified crops in notified areas.",
+    "eligibility_conditions": [
+      "Must be a farmer (including sharecroppers and tenant farmers) growing notified crops",
+      "Enrollment must be completed before the seasonal cut-off date"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer"],
+      "age_groups": ["adult", "senior"],
+      "requires_farmer_category": true
+    },
+    "benefits": "Subsidized crop insurance coverage against yield losses from drought, flood, hailstorm, pests, and post-harvest losses.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land possession or tenancy agreement",
+      "Sowing certificate / crop details",
+      "Bank passbook"
+    ],
+    "application_process": "Apply through the PMFBY National Crop Insurance Portal, nearest bank branch, CSC, or local agriculture office before the seasonal deadline.",
+    "official_website": "https://pmfby.gov.in/",
+    "source_reference": "Department of Agriculture & Farmers Welfare, Government of India (pmfby.gov.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "kcc-scheme",
+    "scheme_name": "Kisan Credit Card (KCC)",
+    "description": "Credit facility providing timely and adequate short-term credit support to farmers for cultivation, post-harvest expenses, and allied activities.",
+    "category": "agriculture",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Individual/joint cultivators, tenant farmers, oral lessees, and animal husbandry/fisheries farmers.",
+    "eligibility_conditions": [
+      "Engaged in agriculture, horticulture, animal husbandry, or fisheries",
+      "Satisfactory banking KYC and land/tenancy documentation"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer"],
+      "age_groups": ["adult", "senior"],
+      "requires_farmer_category": false
+    },
+    "benefits": "Revolving credit limit for crop production and allied needs with interest subvention subject to RBI/Government norms.",
+    "required_documents": [
+      "Identity and address proof (Aadhaar/Voter ID)",
+      "Land ownership or tenancy proof",
+      "Passport-size photographs"
+    ],
+    "application_process": "Submit KCC application at a participating commercial bank, Regional Rural Bank, or Cooperative Bank, or via PM-KISAN / CSC.",
+    "official_website": "https://www.myscheme.gov.in/schemes/kcc",
+    "source_reference": "MyScheme Portal / Department of Financial Services, Government of India",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "ap-farmer-support-demo",
+    "scheme_name": "Andhra Pradesh Farmer Investment Support (Demonstration Record)",
+    "description": "Demonstration entry representing state-level agricultural input assistance in Andhra Pradesh. Exact benefit amounts and operational guidelines should be verified at local Rythu Bharosa Kendras.",
+    "category": "agriculture",
+    "government_level": "state",
+    "applicable_states": ["Andhra Pradesh"],
+    "target_beneficiaries": "Small, marginal, and tenant farmers residing in Andhra Pradesh (demonstration scope).",
+    "eligibility_conditions": [
+      "Resident farmer of Andhra Pradesh",
+      "Valid land record or tenant cultivator card (CCRC)",
+      "Subject to current State Government notification"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer"],
+      "age_groups": ["adult", "senior"],
+      "requires_farmer_category": true
+    },
+    "benefits": "Annual agricultural input support (demonstration placeholder — verify current state government figures at RBK).",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Passbook or Crop Cultivator Rights Card (CCRC)",
+      "Bank account linked with Aadhaar"
+    ],
+    "application_process": "Visit your nearest Rythu Bharosa Kendra (RBK) or Grama Sachivalayam for current enrollment and e-KYC.",
+    "official_website": "https://www.ap.gov.in/",
+    "source_reference": "Demonstration record based on Andhra Pradesh state portal (ap.gov.in) — verify locally",
+    "source_verified": false,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "ayushman-bharat-pmjay",
+    "scheme_name": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+    "description": "Flagship national health assurance scheme providing cashless secondary and tertiary hospitalization care to eligible vulnerable families.",
+    "category": "healthcare",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Economically vulnerable rural and urban families identified under SECC / eligible state lists and senior citizens (70+).",
+    "eligibility_conditions": [
+      "Household listed in eligible SECC 2011 / state-extended beneficiary database, or senior citizen aged 70+ under expanded coverage",
+      "Identity verification via Aadhaar or eligible ID"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer", "worker", "student", "elderly", "other"],
+      "age_groups": ["youth", "adult", "senior"],
+      "income_allowed": ["low", "lower_middle"]
+    },
+    "benefits": "Health coverage up to ₹5,00,000 per family per year for secondary and tertiary care hospitalization at empanelled public and private hospitals.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card / PMJAY Family ID",
+      "Mobile number for e-KYC"
+    ],
+    "application_process": "Verify eligibility at beneficiary.nha.gov.in or visit an Ayushman Arogya Mandir / CSC / empanelled hospital Ayushman Mitra desk.",
+    "official_website": "https://pmjay.gov.in/",
+    "source_reference": "National Health Authority (NHA), Ministry of Health & Family Welfare (pmjay.gov.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "ap-ntr-vaidya-seva-demo",
+    "scheme_name": "Andhra Pradesh State Health Assurance (Dr. NTR Vaidya Seva – Demo)",
+    "description": "Demonstration entry for Andhra Pradesh state-level cashless medical treatment coverage for low- and middle-income families at network hospitals.",
+    "category": "healthcare",
+    "government_level": "state",
+    "applicable_states": ["Andhra Pradesh"],
+    "target_beneficiaries": "Eligible resident families in Andhra Pradesh holding valid rice/health cards (demonstration scope).",
+    "eligibility_conditions": [
+      "Resident family of Andhra Pradesh",
+      "Household income / ration card criteria as per current state health trust guidelines"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer", "worker", "student", "elderly", "other"],
+      "age_groups": ["youth", "adult", "senior"],
+      "income_allowed": ["low", "lower_middle", "middle"]
+    },
+    "benefits": "Cashless surgical and medical procedures at empanelled network hospitals (verify current coverage limit on official trust portal).",
+    "required_documents": [
+      "Aadhaar Card",
+      "Valid Rice Card / Health Card"
+    ],
+    "application_process": "Check eligibility at Grama/Ward Sachivalayam or contact the Vaidya Mitra helpdesk at an empanelled hospital.",
+    "official_website": "https://www.ysraarogyasri.ap.gov.in/",
+    "source_reference": "Demonstration record referencing Andhra Pradesh State Health Trust — verify current guidelines locally",
+    "source_verified": false,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "nsp-nmms",
+    "scheme_name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+    "description": "Central sector scholarship scheme to award scholarships to meritorious students of economically weaker sections to arrest their drop-out at Class VIII and encourage them to continue study at secondary stage.",
+    "category": "education",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Meritorious students studying in Class IX to XII in government, government-aided, and local body schools.",
+    "eligibility_conditions": [
+      "Must be enrolled in a regular government, government-aided, or local body school",
+      "Parental annual income within official NMMSS threshold",
+      "Must pass the state-level NMMSS selection examination"
+    ],
+    "eligibility_rules": {
+      "occupations": ["student"],
+      "age_groups": ["youth"],
+      "income_allowed": ["low", "lower_middle"]
+    },
+    "benefits": "Scholarship of ₹12,000 per annum (₹1,000 per month) for students from Class IX to Class XII.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Previous year marksheet",
+      "School bonafide / enrollment verification",
+      "Student bank account details"
+    ],
+    "application_process": "Apply online through the National Scholarship Portal (scholarships.gov.in) after qualifying in the state selection test.",
+    "official_website": "https://scholarships.gov.in/",
+    "source_reference": "Department of School Education & Literacy, Ministry of Education (scholarships.gov.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "ap-post-matric-demo",
+    "scheme_name": "Andhra Pradesh Post-Matric Fee Reimbursement (Demonstration Record)",
+    "description": "Demonstration entry for state-level tuition fee assistance supporting post-matric students from economically weaker families in Andhra Pradesh.",
+    "category": "education",
+    "government_level": "state",
+    "applicable_states": ["Andhra Pradesh"],
+    "target_beneficiaries": "Students pursuing ITI, Polytechnic, Degree, Engineering, or PG courses in Andhra Pradesh.",
+    "eligibility_conditions": [
+      "Resident student of Andhra Pradesh enrolled in a recognized post-matric institution",
+      "Family income and attendance criteria as per current state rules"
+    ],
+    "eligibility_rules": {
+      "occupations": ["student"],
+      "age_groups": ["youth", "adult"],
+      "income_allowed": ["low", "lower_middle"]
+    },
+    "benefits": "Tuition fee reimbursement support (demonstration record — verify current schedule with college & Sachivalayam).",
+    "required_documents": [
+      "Aadhaar Card",
+      "College admission & bonafide certificate",
+      "Income & Caste certificates",
+      "Bank account details"
+    ],
+    "application_process": "Submit application through college administration and complete biometric verification at Grama/Ward Sachivalayam.",
+    "official_website": "https://jnanabhumi.ap.gov.in/",
+    "source_reference": "Demonstration record referencing Andhra Pradesh Jnanabhumi portal (jnanabhumi.ap.gov.in)",
+    "source_verified": false,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "pmay-gramin",
+    "scheme_name": "Pradhan Mantri Awaas Yojana – Gramin (PMAY-G)",
+    "description": "Central rural housing scheme aimed at providing financial assistance to eligible rural households living in kutcha or dilapidated houses to construct a pucca house with basic amenities.",
+    "category": "housing",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Houseless rural households and families living in zero, one, or two-room kutcha houses.",
+    "eligibility_conditions": [
+      "Rural household without a permanent pucca house",
+      "Identified through SECC / Awaas+ survey and verified by Gram Sabha"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer", "worker", "elderly", "other"],
+      "age_groups": ["adult", "senior"],
+      "income_allowed": ["low", "lower_middle"]
+    },
+    "benefits": "Financial assistance for pucca house construction (₹1.20 lakh in plain areas; ₹1.30 lakh in hilly/difficult areas) plus convergence for toilet and MGNREGA wage days.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Job Card (MGNREGA)",
+      "Bank account details",
+      "Affidavit / Gram Sabha verification"
+    ],
+    "application_process": "Beneficiary lists are verified by the Gram Panchayat / Gram Sabha; contact your local Gram Panchayat or Block Development Office.",
+    "official_website": "https://pmayg.nic.in/",
+    "source_reference": "Ministry of Rural Development, Government of India (pmayg.nic.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "pmay-urban",
+    "scheme_name": "Pradhan Mantri Awas Yojana – Urban (PMAY-U)",
+    "description": "National urban housing mission supporting eligible urban families in Economically Weaker Section (EWS), Low Income Group (LIG), and Middle Income Group categories to own a pucca house.",
+    "category": "housing",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Urban households without a pucca house anywhere in India.",
+    "eligibility_conditions": [
+      "Beneficiary family must not own a pucca house in any part of India",
+      "Household income must fall within EWS/LIG/MIG guidelines of the active phase"
+    ],
+    "eligibility_rules": {
+      "occupations": ["worker", "other", "elderly"],
+      "age_groups": ["adult", "senior"],
+      "income_allowed": ["low", "lower_middle", "middle"]
+    },
+    "benefits": "Interest subsidy or construction/enhancement assistance depending on scheme vertical and current government guidelines.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Income proof",
+      "Address proof and bank account details"
+    ],
+    "application_process": "Apply online through the PMAY-U portal or via the Urban Local Body (Municipal Office) / Common Service Centre.",
+    "official_website": "https://pmaymis.gov.in/",
+    "source_reference": "Ministry of Housing and Urban Affairs, Government of India (pmaymis.gov.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "pm-mudra-yojana",
+    "scheme_name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "description": "National micro-enterprise credit scheme providing collateral-free institutional loans for non-corporate, non-farm small and micro enterprises.",
+    "category": "financial_assistance",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Small shopkeepers, artisans, street vendors, rural entrepreneurs, and micro-manufacturing/service units.",
+    "eligibility_conditions": [
+      "Indian citizen with a viable non-farm income-generating business plan",
+      "Satisfactory KYC and non-defaulter banking history"
+    ],
+    "eligibility_rules": {
+      "occupations": ["worker", "other"],
+      "age_groups": ["adult"]
+    },
+    "benefits": "Collateral-free micro-business loans under Shishu, Kishore, Tarun, and Tarun Plus categories through participating banks and NBFCs.",
+    "required_documents": [
+      "Identity and address proof (Aadhaar/PAN)",
+      "Business activity / shop establishment proof",
+      "Bank statement / quotation for equipment"
+    ],
+    "application_process": "Apply via the JanSamarth portal (jansamarth.in) or directly at a nearby commercial bank, RRB, or MFI branch.",
+    "official_website": "https://www.mudra.org.in/",
+    "source_reference": "Micro Units Development & Refinance Agency / Department of Financial Services (mudra.org.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "atal-pension-yojana",
+    "scheme_name": "Atal Pension Yojana (APY)",
+    "description": "Government-backed pension scheme focused on citizens in the unorganized sector to provide a guaranteed minimum monthly pension after age 60.",
+    "category": "financial_assistance",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Indian citizens aged 18 to 40 years with a savings bank account who are not income-taxpayers.",
+    "eligibility_conditions": [
+      "Age between 18 and 40 years at the time of joining",
+      "Must hold an active savings bank or post office account",
+      "Must not be an income-tax payer (per revised rules)"
+    ],
+    "eligibility_rules": {
+      "occupations": ["farmer", "worker", "other"],
+      "age_groups": ["adult"],
+      "income_allowed": ["low", "lower_middle", "middle"]
+    },
+    "benefits": "Guaranteed monthly pension of ₹1,000 to ₹5,000 after attaining age 60 based on contribution level.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Savings bank account / passbook",
+      "Active mobile number"
+    ],
+    "application_process": "Enroll through your bank branch, net banking, or post office by submitting the APY registration form.",
+    "official_website": "https://www.npscra.nsdl.co.in/scheme-details.php",
+    "source_reference": "Pension Fund Regulatory and Development Authority (PFRDA), Government of India",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "mgnrega",
+    "scheme_name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "description": "Demand-driven rural wage employment guarantee scheme providing at least 100 days of guaranteed wage employment in a financial year to rural households.",
+    "category": "welfare",
+    "government_level": "central",
+    "applicable_states": ["All India"],
+    "target_beneficiaries": "Adult members of rural households willing to do unskilled manual work.",
+    "eligibility_conditions": [
+      "Must be an adult member (18+ years) of a rural household",
+      "Willing to undertake unskilled manual work at notified wage rates"
+    ],
+    "eligibility_rules": {
+      "occupations": ["worker", "farmer", "other"],
+      "age_groups": ["adult", "senior"]
+    },
+    "benefits": "Minimum 100 days of guaranteed unskilled wage employment per rural household per financial year, with wages paid directly to bank/post office accounts.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Proof of rural residence",
+      "Bank or Post Office account details"
+    ],
+    "application_process": "Apply for a Job Card at your local Gram Panchayat; once issued, submit a written or oral request for work.",
+    "official_website": "https://nrega.nic.in/",
+    "source_reference": "Ministry of Rural Development, Government of India (nrega.nic.in)",
+    "source_verified": true,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  },
+  {
+    "scheme_id": "ap-social-pension-demo",
+    "scheme_name": "Andhra Pradesh Social Security Pension (Demonstration Record)",
+    "description": "Demonstration entry for Andhra Pradesh monthly social security pension supporting senior citizens, widows, and persons with disabilities.",
+    "category": "welfare",
+    "government_level": "state",
+    "applicable_states": ["Andhra Pradesh"],
+    "target_beneficiaries": "Senior citizens, widows, artisans, and differently-abled residents in Andhra Pradesh (demonstration scope).",
+    "eligibility_conditions": [
+      "Permanent resident of Andhra Pradesh",
+      "Meets age, disability, or household income thresholds as per state guidelines"
+    ],
+    "eligibility_rules": {
+      "occupations": ["elderly", "other", "worker"],
+      "age_groups": ["senior", "adult"],
+      "income_allowed": ["low", "lower_middle"]
+    },
+    "benefits": "Monthly financial pension support (demonstration placeholder — verify current pension amounts at Grama/Ward Sachivalayam).",
+    "required_documents": [
+      "Aadhaar Card",
+      "Age / Medical / Income certificate as applicable",
+      "Rice Card / Bank details"
+    ],
+    "application_process": "Apply through your local Grama or Ward Sachivalayam with supporting certificates for field verification.",
+    "official_website": "https://sspensions.ap.gov.in/",
+    "source_reference": "Demonstration record referencing Andhra Pradesh Social Security Pensions portal (sspensions.ap.gov.in)",
+    "source_verified": false,
+    "last_verified_date": "2026-11-01",
+    "supported_languages": ["te", "hi", "en"]
+  }
+]
